@@ -21,6 +21,8 @@ const treats = [
   "Wet kiss",
   "Love poem coupon",
   "Fancy breakfast coupon",
+  "Bone crushing hug",
+  "Chomp attack",
   "Presents!",
   "Christmaaaaaas",
 ];
