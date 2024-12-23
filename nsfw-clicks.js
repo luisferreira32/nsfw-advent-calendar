@@ -63,7 +63,7 @@ function createAdventDays() {
     )} days to start opening!`;
   }
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 1; i < 26; i++) {
     let x,
       y,
       overlapskipAttempts = 0;
